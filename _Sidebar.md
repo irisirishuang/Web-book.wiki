@@ -1,8 +1,6 @@
 ## 项目介绍
 
 * [项目目标](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
-    * [Install Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
-    * [Cheat Sheet](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
 * [成员介绍](http://onevcat.github.io/Kingfisher/)
 
 ## 项目计划
