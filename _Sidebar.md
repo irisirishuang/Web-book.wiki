@@ -1,22 +1,21 @@
-## Getting Started
+## 项目介绍
 
-* [Getting Started with Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
+* [项目目标](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
     * [Install Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
     * [Cheat Sheet](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
-* [API Reference](http://onevcat.github.io/Kingfisher/)
+* [成员介绍](http://onevcat.github.io/Kingfisher/)
 
-## Migration Guide
+## 项目计划
 
-* [3.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
-* [2.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-2.0-Migration-Guide)
+* [里程碑](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
+* [迭代计划](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-2.0-Migration-Guide)
 
-## Communication
+## 设计文档
 
-* [FAQ](https://github.com/onevcat/Kingfisher/wiki/FAQ)
-* [Ask a question](http://stackoverflow.com/search?q=kingfisher)
-* [Submit an issue](https://github.com/onevcat/Kingfisher/issues/new)
-* [Open a pull request](https://github.com/onevcat/Kingfisher/compare)
+* [UX设计](https://github.com/onevcat/Kingfisher/wiki/FAQ)
+* [技术选型](http://stackoverflow.com/search?q=kingfisher)
+* [方案设计](https://github.com/onevcat/Kingfisher/issues/new)
 
-## Information
+## 开发文档
 
-* [Change Log](https://github.com/onevcat/Kingfisher/blob/master/CHANGELOG.md)
+* [XXX](https://github.com/onevcat/Kingfisher/blob/master/CHANGELOG.md)
